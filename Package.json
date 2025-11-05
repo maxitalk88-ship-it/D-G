@@ -1,0 +1,14 @@
+{
+  "name": "dandg-miniapp",
+  "version": "1.0.0",
+  "description": "D&G P2P & Auction Telegram Mini App",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.3",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}

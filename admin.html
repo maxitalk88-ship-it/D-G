@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D&G Admin</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #14213d, #000000);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      margin: 10px auto;
+      padding: 20px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 450px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+    button {
+      background-color: #fca311;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin: 5px;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+    input {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      width: 80%;
+      margin: 5px 0;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>👑 D&G Admin Dashboard</header>
+
+  <div class="card">
+    <h2>Verify Payments</h2>
+    <input type="text" placeholder="Order ID" /><br>
+    <button>Verify Payment</button>
+  </div>
+
+  <div class="card">
+    <h2>Ban User</h2>
+    <input type="text" placeholder="User ID" /><br>
+    <button>Ban User</button>
+  </div>
+
+  <div class="card">
+    <h2>System Settings</h2>
+    <p>Admin fee: <strong>2%</strong></p>
+    <p>All payments go to Admin account before seller release.</p>
+  </div>
+
+  <footer style="margin-top:30px; opacity:0.8;">
+    © D&G Marketplace | Powered by Telegram Payments
+  </footer>
+</body>
+</html>

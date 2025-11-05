@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D&G | P2P & Auction</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+    header {
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    section {
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    button {
+      background-color: #ffb703;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background-color: #ffd60a;
+    }
+    .payment {
+      text-align: left;
+      font-size: 15px;
+      margin: 10px 0;
+    }
+    input, select {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      width: 80%;
+      margin: 5px 0;
+      font-size: 15px;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #eee;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <header>💎 D&G — P2P & Auction Market</header>
+
+  <section>
+    <div class="card">
+      <h2>Sell Social Media Account</h2>
+      <input type="text" placeholder="Platform (e.g. Instagram, TikTok)" /><br>
+      <input type="text" placeholder="Followers / Details" /><br>
+      <input type="number" placeholder="Price (USD)" /><br>
+      <select>
+        <option>Payment Method</option>
+        <option>USDT</option>
+        <option>TON</option>
+        <option>Telegram Stars</option>
+        <option>Local Currency</option>
+        <option>Card</option>
+        <option>Transfer</option>
+      </select><br>
+      <button>List for Sale</button>
+    </div>
+
+    <div class="card">
+      <h2>Start an Auction</h2>
+      <input type="text" placeholder="Platform (e.g. Twitter)" /><br>
+      <input type="text" placeholder="Account Info" /><br>
+      <input type="number" placeholder="Starting Bid (USD)" /><br>
+      <input type="number" placeholder="Buy Now Price (optional)" /><br>
+      <button>Start Auction</button>
+    </div>
+
+    <div class="card">
+      <h2>Active Listings & Auctions</h2>
+      <p>Buy verified accounts or join active auctions safely.</p>
+      <button>View Listings</button>
+    </div>
+  </section>
+
+  <footer>
+    ⚖️ All payments are sent to D&G Admin wallet.  
+    2% admin fee applies.  
+    Proof of payment (screenshot + transaction ID + real name) is required.  
+    Admin holds accounts until transfer is complete.
+  </footer>
+</body>
+</html>
